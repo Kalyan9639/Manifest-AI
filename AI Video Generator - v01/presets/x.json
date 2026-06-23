@@ -1,0 +1,21 @@
+{
+  "name": "X",
+  "aspect_ratio": "16:9",
+  "resolution": [1920, 1080],
+  "max_duration_seconds": 140,
+  "style": "professional",
+  "caption_style": "subtitle",
+  "silence_threshold_db": -35,
+  "min_silence_duration_ms": 300,
+  "punch_in_scale": 1.15,
+  "pattern_interrupt_interval_seconds": 4,
+  "bgm_volume_speech": 0.10,
+  "bgm_volume_gap": 0.60,
+  "encoding": {
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "slow",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k"
+  }
+}

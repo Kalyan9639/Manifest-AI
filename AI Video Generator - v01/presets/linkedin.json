@@ -1,0 +1,21 @@
+{
+  "name": "LinkedIn",
+  "aspect_ratio": "4:5",
+  "resolution": [1080, 1350],
+  "max_duration_seconds": 180,
+  "style": "professional",
+  "caption_style": "subtitle",
+  "silence_threshold_db": -40,
+  "min_silence_duration_ms": 400,
+  "punch_in_scale": 1.1,
+  "pattern_interrupt_interval_seconds": 6,
+  "bgm_volume_speech": 0.08,
+  "bgm_volume_gap": 0.50,
+  "encoding": {
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "slow",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k"
+  }
+}
