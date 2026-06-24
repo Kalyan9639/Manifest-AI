@@ -1,0 +1,25 @@
+{
+  "name": "Reels",
+  "aspect_ratio": "9:16",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "max_duration_seconds": 90,
+  "style": "fast_paced",
+  "caption_style": "word_pop",
+  "silence_threshold_db": -35,
+  "min_silence_duration_ms": 300,
+  "punch_in_scale": 1.2,
+  "pattern_interrupt_interval_seconds": 3,
+  "bgm_volume_speech": 0.12,
+  "bgm_volume_gap": 0.65,
+  "encoding": {
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "slow",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k"
+  },
+  "transition_duration": 0.3
+}
